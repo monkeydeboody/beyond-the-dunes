@@ -29,6 +29,26 @@
 .dark .card .muted {
   color: var(--muted);
 }
+
+#map-list > .route-row {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    padding: 18px 20px !important;
+    gap: 0 !important;
+}
+
+#map-list > .route-row > div {
+    width: 100%;
+    min-width: 0;
+}
+
+#map-list .links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#405743"/><circle cx="34" cy="14" r="6" fill="#e8c28d"/><path d="M5 34Q15 12 28 34T46 28V43H5Z" fill="#dfb980"/><path d="M4 39Q20 25 43 39" stroke="#fff6dc" stroke-width="2" fill="none"/></svg><span>Beyond the Dunes<small>ما وراء الرمال · AL DHAFRA</small></span></a><button class="btn subtle menu" id="menu" aria-controls="navlinks" aria-expanded="false">Menu</button><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#heritage">Heritage</a><a href="#makers">Local makers</a><a href="#map-explore">Map</a><a href="#saved">Saved <span id="saved-count">0</span></a><a href="#partners">Partners</a>
