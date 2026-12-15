@@ -289,7 +289,9 @@ function card(p) {
 }
 
 function renderPlaces(){let q=$('search').value.toLowerCase().trim(),r=$('filter-region').value,i=$('filter-interest').value;let p=places.filter(p=>(r==='All'||p.region===r)&&(i==='all'||p.tags.includes(i))&&[p.name,p.desc,p.area,...p.tags].join(' ').toLowerCase().includes(q));$('place-count').textContent=`${p.length} ${p.length===1?'place':'places'} found`; $('places').innerHTML=p.length?p.map(card).join(''):'<div class="empty">No matches. Try a different search or filter.</div>'}
-function renderMap(){let r=$('map-area').value;let items=all.filter(p=>r==='All'||p.region===r);$('map-list').innerHTML=items.map(p=>`<div class="route-row"><div><strong>${esc(p.name)}</strong><p class="small muted">${esc(p.area)}</p><div class="links">${p.id==='siaa'?ext(p.url,'Online initiative'):ext(mapLink(p),'Find on map')}${saveButton(p.id)}</div></div></div>`).join('');$('map-frame').replaceChildren()}
+function renderMap(){let r=$('map-area').value;let items=all.filter(p=>r==='All'||p.region===r);$('map-list').innerHTML=items.map(p=>`<div class="route-row"><div style="min-width:0;">
+${placePhotos[p.id] ? photoCard(p) : ''}
+<strong>${esc(p.name)}</strong><p class="small muted">${esc(p.area)}</p><div class="links">${p.id==='siaa'?ext(p.url,'Online initiative'):ext(mapLink(p),'Find on map')}${saveButton(p.id)}</div></div></div>`).join('');$('map-frame').replaceChildren()}
 $('map-area').addEventListener('change',renderMap);
 $('load-map').addEventListener('click',()=>{let boxes={Liwa:'53.45,23.00,54.10,23.30',Dalma:'52.20,24.39,52.40,24.58','Madinat Zayed':'53.60,23.55,54.00,23.78','Al Sila':'51.60,24.00,51.90,24.20',All:'51.50,22.90,54.15,24.70'};let f=document.createElement('iframe');f.className='map-embed';f.title='OpenStreetMap area overview';f.referrerPolicy='no-referrer';f.src='https://www.openstreetmap.org/export/embed.html?bbox='+encodeURIComponent(boxes[$('map-area').value])+'&layer=mapnik';$('map-frame').replaceChildren(f)});
 function renderBusinesses(){$('businesses').innerHTML=businesses.map(card).join('')}
