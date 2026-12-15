@@ -49,11 +49,55 @@
     gap: 12px;
 }
 
+.hero-panel {
+  background-image: url('./oasis.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-art {
+  display: none;
+}
+
+.hero-panel::after {
+  background: linear-gradient(
+    90deg,
+    rgba(248, 239, 217, 0.98) 0%,
+    rgba(248, 239, 217, 0.90) 35%,
+    rgba(248, 239, 217, 0.35) 65%,
+    transparent 100%
+  );
+}
+
+.hero-note a {
+  color: white;
+}
+
+@media (max-width: 540px) {
+  .hero-panel::after {
+    background: linear-gradient(
+      180deg,
+      rgba(248, 239, 217, 0.98) 0%,
+      rgba(248, 239, 217, 0.85) 50%,
+      transparent 100%
+    );
+  }
+}
 </style></head><body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#405743"/><circle cx="34" cy="14" r="6" fill="#e8c28d"/><path d="M5 34Q15 12 28 34T46 28V43H5Z" fill="#dfb980"/><path d="M4 39Q20 25 43 39" stroke="#fff6dc" stroke-width="2" fill="none"/></svg><span>Beyond the Dunes<small>ما وراء الرمال · AL DHAFRA</small></span></a><button class="btn subtle menu" id="menu" aria-controls="navlinks" aria-expanded="false">Menu</button><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#heritage">Heritage</a><a href="#makers">Local makers</a><a href="#map-explore">Map</a><a href="#saved">Saved <span id="saved-count">0</span></a><a href="#partners">Partners</a>
 <a href="#feedback">Feedback</a><a class="btn" href="#planner">Plan a journey</a></nav></div></header>
-<main id="main"><div id="top" class="wrap hero"><div class="hero-panel"><svg class="hero-art" viewBox="0 0 1200 550" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8e9c7"/><stop offset="1" stop-color="#e8ad72"/></linearGradient><linearGradient id="dune" x2="1" y2="1"><stop stop-color="#e2a865"/><stop offset="1" stop-color="#98613e"/></linearGradient></defs><rect width="1200" height="550" fill="url(#sky)"/><circle cx="952" cy="119" r="63" fill="#fff2ca"/><path d="M0 370Q240 125 500 335T1200 239V550H0Z" fill="#c38d5b"/><path d="M0 438Q350 217 676 372T1200 333V550H0Z" fill="#d9a168"/><path d="M0 460Q310 382 555 472T1200 388V550H0Z" fill="url(#dune)"/><path d="M0 520Q340 411 710 505T1200 450V550H0Z" fill="#875737"/><g transform="translate(850 284)" fill="#815338"><path d="M0 105V29h20V17h20v12h22V17h22v12h20v76Z"/><path d="M-15 105V0h12v-12h15V0h14v105ZM88 105V-6h12v-12h14V-6h15v111Z"/><path d="M43 105V77q10-24 20 0v28" fill="#4f4030"/></g><g stroke="#4c5b3d" stroke-width="5" stroke-linecap="round" fill="none" transform="translate(1050 315)"><path d="M0 103Q-8 45 0 0M0 0Q-40-24-56 1M0 0Q37-30 57-4M0 0Q-29 3-42 23M0 0Q30 5 39 26M0 0Q-5-37 18-43"/></g></svg><div class="hero-copy"><div class="eyebrow">A different side of the UAE</div><h1>There’s more<br>beyond the dunes.</h1><p>Discover Al Dhafra’s living heritage, find local producers and keep a connection with the people behind the places.</p><div class="actions"><a class="btn" href="#planner">Build my journey →</a><a class="btn secondary" href="#heritage">Explore heritage</a></div></div><div class="hero-note">Original illustration · inspired by Liwa</div></div><div class="strip"><div><strong>Discover a place</strong><span>Explore heritage from official sources.</span></div><div><strong>Meet a maker</strong><span>Find regional producers and initiatives.</span></div><div><strong>Keep the connection</strong><span>Save discoveries for after your visit.</span></div></div></div>
+<main id="main"><div id="top" class="wrap hero"><div class="hero-panel"><svg class="hero-art" viewBox="0 0 1200 550" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f8e9c7"/><stop offset="1" stop-color="#e8ad72"/></linearGradient><linearGradient id="dune" x2="1" y2="1"><stop stop-color="#e2a865"/><stop offset="1" stop-color="#98613e"/></linearGradient></defs><rect width="1200" height="550" fill="url(#sky)"/><circle cx="952" cy="119" r="63" fill="#fff2ca"/><path d="M0 370Q240 125 500 335T1200 239V550H0Z" fill="#c38d5b"/><path d="M0 438Q350 217 676 372T1200 333V550H0Z" fill="#d9a168"/><path d="M0 460Q310 382 555 472T1200 388V550H0Z" fill="url(#dune)"/><path d="M0 520Q340 411 710 505T1200 450V550H0Z" fill="#875737"/><g transform="translate(850 284)" fill="#815338"><path d="M0 105V29h20V17h20v12h22V17h22v12h20v76Z"/><path d="M-15 105V0h12v-12h15V0h14v105ZM88 105V-6h12v-12h14V-6h15v111Z"/><path d="M43 105V77q10-24 20 0v28" fill="#4f4030"/></g><g stroke="#4c5b3d" stroke-width="5" stroke-linecap="round" fill="none" transform="translate(1050 315)"><path d="M0 103Q-8 45 0 0M0 0Q-40-24-56 1M0 0Q37-30 57-4M0 0Q-29 3-42 23M0 0Q30 5 39 26M0 0Q-5-37 18-43"/></g></svg><div class="hero-copy"><div class="eyebrow">A different side of the UAE</div><h1>There’s more<br>beyond the dunes.</h1><p>Discover Al Dhafra’s living heritage, find local producers and keep a connection with the people behind the places.</p><div class="actions"><a class="btn" href="#planner">Build my journey →</a><a class="btn secondary" href="#heritage">Explore heritage</a></div></div><div class="hero-note">
+  Liwa Oasis ·
+  <a href="https://commons.wikimedia.org/wiki/File:Liwa_Oasis_palm_trees_with_the_desert_view.jpg"
+     target="_blank" rel="noopener noreferrer">
+    Josephyousry
+  </a> ·
+  <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+     target="_blank" rel="noopener noreferrer">
+    CC BY-SA 4.0
+  </a> · Display cropped
+</div></div><div class="strip"><div><strong>Discover a place</strong><span>Explore heritage from official sources.</span></div><div><strong>Meet a maker</strong><span>Find regional producers and initiatives.</span></div><div><strong>Keep the connection</strong><span>Save discoveries for after your visit.</span></div></div></div>
 <section id="planner"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Your journey, your pace</div><h2>Find your own Dhafra.</h2><p class="muted">Choose your interests and receive a tailored discovery shortlist, with heritage places and a related business or maker initiative to remember.</p></div></div><div class="planner"><form id="plan-form"><div class="form-grid"><label>Where would you like to explore?<select id="region"><option value="Liwa">Liwa Oasis</option><option value="Dalma">Dalma Island</option><option value="All">Across Al Dhafra (inspiration)</option></select></label><label>What interests you?<select id="interest"><option value="all">A little of everything</option><option value="history">History & architecture</option><option value="food">Food & agriculture</option><option value="craft">Craft & community</option><option value="sea">Maritime heritage</option></select></label><label>How much exploring?<select id="pace"><option value="1">A short discovery · 1 place</option><option value="2" selected>More to explore · 2 places</option><option value="3">A deeper discovery · up to 3 places</option></select></label></div><div class="actions"><button class="btn" type="submit">Create my journey →</button></div></form><div id="plan-result" class="result" aria-live="polite"></div></div></div></section>
 <section id="heritage" class="divider"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Stories in the landscape</div><h2>Explore the heritage.</h2><p class="muted">Discover cultural places beyond the familiar city skyline. Check official visitor information before travelling.</p></div></div><div class="filters"><label>Search places<input id="search" type="search" placeholder="Search by name or interest"></label><label>Area<select id="filter-region"><option value="All">All areas</option><option value="Liwa">Liwa</option><option value="Dalma">Dalma Island</option></select></label><label>Interest<select id="filter-interest"><option value="all">All interests</option><option value="history">History</option><option value="food">Agriculture</option><option value="sea">Maritime</option></select></label></div><p id="place-count" class="small muted" aria-live="polite"></p><div class="grid" id="places"></div></div></section>
 <section id="makers" class="dark"><div class="wrap"><div class="section-head"><div><div class="eyebrow">Take Dhafra home</div><h2>Support the people<br>behind the place.</h2><p class="muted">Discover regional producers, local traders, an island restaurant and a maker-support initiative. Save their links and reconnect after your trip. These are source-backed listings, not confirmed partners. Individual ownership and availability are not independently confirmed.</p></div></div><div class="grid" id="businesses"></div></div></section>
@@ -219,8 +263,35 @@ const placePhotos = {
   ]
 };
 
+
 function photoCard(p) {
+  const extraPhotos = {
+    dates: "dates.jpg",
+    honey: "honey.jpg",
+    western: "western.jpg",
+    muharat: "muharat.jpg",
+    siaa: "siaa.jpg",
+    dhafrafort: "dhafrafort.jpg"
+  };
+
+  if (extraPhotos[p.id]) {
+    return `
+      <div class="art"
+           style="height:210px;position:relative;">
+        ${art(p.kind)}
+        <img
+          src="./${extraPhotos[p.id]}"
+          alt="${esc(p.name)}"
+          loading="lazy"
+          style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;"
+          onerror="this.remove();"
+        >
+      </div>
+    `;
+  }
+
   const photo = placePhotos[p.id];
+
 
   if (!photo) {
     return `<div class="art">${art(p.kind)}</div>`;
