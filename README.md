@@ -68,6 +68,6 @@ We would first measure whether adult volunteers can save a pair and reopen the c
 
 ## Technical notes
 
-The site uses HTML, CSS and JavaScript in `index.html` with photographs in the repository root. For local use, clone the repository, run `python3 -m http.server 8000` in the root and open `http://localhost:8000/`. No build step or account is needed.
+The site uses HTML, CSS and JavaScript in `index.html` with photographs in the `images/` folder. For local use, clone the repository, run `python3 -m http.server 8000` in the root and open `http://localhost:8000/`. No build step or account is needed.
 
 Saved lists use storage in the current browser. Clearing site data or ending a private session can erase them. External maps and listing links require internet access. Map searches do not confirm directions, opening hours, access rights or bookings. The optional anonymous feedback form is for adults aged 18 or older. The planner works without completing it.
