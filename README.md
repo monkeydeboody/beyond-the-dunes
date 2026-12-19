@@ -36,7 +36,7 @@ Two people explored the site on their phones while our team spoke with them. We 
 | The same visitor described finding shopping and heritage options that matched his interests (3:27–3:46). | We kept the place and business together and included a direct **View saved list** link in the result. |
 | Visitor 2 wanted a stop before an outing he had already planned (5:53–6:00). | We added **Suggest one stop**. It uses the current area and interest, even if the visitor had selected several stops. |
 
-During development, we also replaced illustrated destination cards with photographs following feedback. See the [15 December change](https://github.com/monkeydeboody/beyond-the-dunes/commit/59929103ee05bb056502be1f591c751721a26e3c) and the comparison around 0:24 in the demo. The footage shows the build used during testing. The live planner includes our final revisions.
+During development, we also replaced illustrated destination cards with photographs following feedback. See the [15 December change](https://github.com/monkeydeboody/beyond-the-dunes/commit/59929103ee05bb056502be1f591c751721a26e3c) and the photo cards from 0:24 in the [demo](https://monkeydeboody.github.io/beyond-the-dunes/demo.html). The walkthrough uses captures of the updated website. Look for **Suggest one stop** at 0:13 and **View saved list** at 0:47.
 
 These observations describe guided use. We have yet to measure how often visitors return to a saved listing or make a purchase.
 
